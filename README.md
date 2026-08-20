@@ -27,7 +27,9 @@
 
 这种方法适合不想折腾海外支付环境的用户，就一个目标：我要开通订阅！
 
-推荐 [goplus.pro](https://www.goplus.pro) 平台。**浏览器地址栏直接访问：goplus.pro**
+## 推荐 [goplus.pro](https://www.goplus.pro) 
+
+### **浏览器地址栏直接访问：goplus.pro**
 
 个人已经用了有一年多了，非常稳定。从付款到开通基本1分钟就能搞定。
 
